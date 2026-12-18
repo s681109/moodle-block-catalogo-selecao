@@ -1,4 +1,4 @@
-@block_catalogo_publico @javascript
+@block_catalogoselecao @javascript
 Feature: Public catalogue showcase block
   In order to feature the course catalogue on the site homepage
   As an administrator
@@ -8,7 +8,7 @@ Feature: Public catalogue showcase block
     Given I log in as "admin"
     And I am on site homepage
     And I turn editing mode on
-    When I set the field "Add a block" to "Public course catalogue showcase"
+    When I set the field "Add a block" to "Selection catalogue showcase"
     And I hover "Add" "button"
     And I press "Add"
     Then I should see "Course catalog"

@@ -4,10 +4,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 /** Block that embeds the reusable public catalogue showcase. */
-class block_catalogo_publico extends block_base {
+class block_catalogoselecao extends block_base {
     /** Return the title managed in the block administration settings. */
     private static function configured_title(): string {
-        return get_config('block_catalogo_publico', 'title') ?: get_string('pluginname', 'block_catalogo_publico');
+        return get_config('block_catalogoselecao', 'title') ?: get_string('pluginname', 'block_catalogoselecao');
     }
 
     public function init(): void {
@@ -28,7 +28,7 @@ class block_catalogo_publico extends block_base {
         if ($PAGE->user_is_editing()) {
             return false;
         }
-        $showtitle = get_config('block_catalogo_publico', 'showtitle');
+        $showtitle = get_config('block_catalogoselecao', 'showtitle');
         return $showtitle !== false && !$showtitle;
     }
 
@@ -47,7 +47,7 @@ class block_catalogo_publico extends block_base {
             return $this->content;
         }
         $this->content = new stdClass();
-        $this->content->text = $OUTPUT->render(new \local_catalogo_publico\output\showcase(true));
+        $this->content->text = $OUTPUT->render(new \local_catalogoselecao\output\showcase(true));
         $this->content->footer = '';
         return $this->content;
     }

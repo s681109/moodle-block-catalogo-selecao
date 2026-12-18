@@ -8,7 +8,7 @@ require_once($CFG->libdir . '/blocklib.php');
 
 $context = context_course::instance(SITEID);
 if ($DB->record_exists('block_instances', [
-    'blockname' => 'catalogo_publico',
+    'blockname' => 'catalogoselecao',
     'parentcontextid' => $context->id,
     'pagetypepattern' => 'site-index',
 ])) {
@@ -19,7 +19,7 @@ if ($DB->record_exists('block_instances', [
 // Remove the early test instance created in the system context, if present.
 $systemcontext = context_system::instance();
 if ($legacy = $DB->get_record('block_instances', [
-    'blockname' => 'catalogo_publico',
+    'blockname' => 'catalogoselecao',
     'parentcontextid' => $systemcontext->id,
     'pagetypepattern' => 'site-index',
 ])) {
@@ -31,6 +31,6 @@ $page->set_context($context);
 $page->set_course(get_site());
 $page->set_pagetype('site-index');
 $page->blocks->add_region('catalogo');
-$page->blocks->add_block('catalogo_publico', 'catalogo', 0, false, 'site-index');
+$page->blocks->add_block('catalogoselecao', 'catalogo', 0, false, 'site-index');
 
 echo "The catalogue showcase block was added to the front-page catalogue region.\n";

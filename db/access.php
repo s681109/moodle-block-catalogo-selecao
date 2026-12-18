@@ -6,10 +6,10 @@ defined('MOODLE_INTERNAL') || die();
 /**
  * Capabilities for the public catalogue block.
  *
- * @package    block_catalogo_publico
+ * @package    block_catalogoselecao
  */
 $capabilities = [
-    'block/catalogo_publico:addinstance' => [
+    'block/catalogoselecao:addinstance' => [
         'captype' => 'write',
         'contextlevel' => CONTEXT_BLOCK,
         'archetypes' => [

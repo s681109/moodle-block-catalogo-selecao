@@ -1,6 +1,13 @@
-# Histórico de alterações — Vitrine do catálogo público de cursos
+# Histórico de alterações — Vitrine do catálogo de seleção
 
 O repositório não utiliza tags de distribuição. O histórico Git da branch estável correspondente ao Moodle é a referência detalhada.
+
+## Fundação independente para Moodle 5.1 — 18/12/2026
+
+- Criado o componente `block_catalogoselecao`, derivado da última versão estável da vitrine original para Moodle 5.1.
+- A dependência e a renderização passaram a usar exclusivamente `local_catalogoselecao`.
+- Renomeados componente, namespace, capability, configurações, idiomas, teste Behat e comando de posicionamento.
+- O bloco original `block_catalogo_publico` permanece preservado em seu próprio repositório e não é alterado por esta linha.
 
 ## Consolidação documental — 16/12/2026
 
@@ -9,7 +16,7 @@ O repositório não utiliza tags de distribuição. O histórico Git da branch e
 ## Moodle 5.1 — `MOODLE_501_STABLE`
 
 - Versão `2026121500`, release `0.1.0`.
-- Vitrine reutiliza a descoberta pública do `local_catalogo_publico`, sem duplicar regras de curso, filtros ou templates de catálogo.
+- Vitrine reutiliza a descoberta pública do `local_catalogoselecao`, sem duplicar regras de curso, filtros ou templates de catálogo.
 
 ## Moodle 4.5 — `MOODLE_405_STABLE`
 
